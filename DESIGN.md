@@ -1,0 +1,5 @@
+# Unique Lab design system
+
+The brief defines a midnight product-engineering studio: ink surfaces, cool white editorial sections, electric violet primary actions and restrained cyan connections. Use Space Grotesk for headings and Inter for body. The signature artwork is a custom HTML product constellation: a large analytics interface, layered mobile workflow and linked architecture modules. Interface content is explicitly illustrative.
+Typography uses a 16px body minimum, fluid display sizing capped at 96px and -0.04em tracking. Layout max-width 1280px; desktop gutters 64px, mobile 22px. Sections have 100–130px vertical spacing. Corners use 8–14px. Borders describe panels; shadows appear only on layered product artwork.
+Home is Persuade; project views are Experience; insights are Read. Motion is limited to the hero's visible entrance and functional hover/focus feedback. All routes inherit this system. Mobile artwork is recomposed rather than hidden. Light sections anchor services and FAQs; work and process return to ink.
